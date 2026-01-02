@@ -1,0 +1,76 @@
+{
+  "profile": {
+    "name": "Indresh Kushwaha",
+    "role": "Senior Full Stack & DevOps Engineer",
+    "experience": "4+ Years",
+    "headline": "Building scalable digital ecosystems with precision engineering.",
+    "about": "Expert in Next.js, Cloud Architecture, and CI/CD pipelines. Transforming complex requirements into elegant, high-performance web solutions.",
+    "socials": {
+      "github": "https://github.com/indresh",
+      "linkedin": "https://linkedin.com/in/indresh"
+    }
+  },
+  "projects": [
+    {
+      "name": "Ember Learning",
+      "url": "emberlearning.org/",
+      "stack": ["Next.js", "React", "Tailwind"],
+      "description": "Interactive educational platform for modern learners.",
+      "gradient": "from-blue-400 to-indigo-500"
+    },
+    {
+      "name": "Deap Learning",
+      "url": "deaplearning.com",
+      "stack": ["Next.js", "AI Integration", "Python"],
+      "description": "Deep learning research and application showcase.",
+      "gradient": "from-purple-400 to-pink-500"
+    },
+    {
+      "name": "Bansal Agency",
+      "url": "bansalagency.com",
+      "stack": ["Next.js", "Framer Motion", "CMS"],
+      "description": "Digital agency portfolio with high-performance animations.",
+      "gradient": "from-orange-400 to-red-500"
+    },
+    {
+      "name": "Learning Library 24",
+      "url": "learninglibrary24.com",
+      "stack": ["Next.js", "NestJS", "PostgreSQL"],
+      "description": "Comprehensive resource library with microservices architecture.",
+      "gradient": "from-emerald-400 to-teal-500"
+    }
+  ],
+  "services": [
+    {
+      "title": "Full Stack Development",
+      "price": "$2,500+",
+      "description": "End-to-end web applications built with Next.js and modern backend technologies.",
+      "features": ["React/Next.js Frontend", "Node/NestJS Backend", "Database Design", "API Integration"]
+    },
+    {
+      "title": "DevOps & Cloud Infrastructure",
+      "price": "$1,500+",
+      "description": "Robust CI/CD pipelines and cloud architecture setup for scalability.",
+      "features": ["AWS/GCP Setup", "Docker & Kubernetes", "CI/CD Pipelines", "Monitoring & Logging"]
+    },
+    {
+      "title": "Enterprise Solution",
+      "price": "Custom",
+      "description": "Tailored software solutions for large-scale organizational needs.",
+      "features": ["Microservices Architecture", "High Availability", "Security Audits", "24/7 Support"]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah J.",
+      "role": "Product Manager",
+      "content": "Indresh transformed our deployment process. What took hours now takes minutes."
+    },
+    {
+      "name": "Michael C.",
+      "role": "Founder, TechStart",
+      "content": "The attention to detail in the UI combined with rock-solid backend logic is rare."
+    }
+  ]
+}
+
