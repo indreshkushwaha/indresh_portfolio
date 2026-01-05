@@ -106,11 +106,42 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="text-xl md:text-2xl text-foreground/60 max-w-3xl mx-auto mb-12 leading-relaxed font-light"
+            className="text-xl md:text-2xl text-foreground/70 max-w-3xl mx-auto mb-8 leading-relaxed font-light"
           >
-            {data.profile.experience} of crafting scalable digital solutions
-            <br />
-            <span className="text-brand-primary">Next.js</span> • <span className="text-brand-secondary">DevOps</span> • <span className="text-brand-primary">CI/CD</span>
+            {data.profile.headline}
+          </motion.p>
+          
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.45 }}
+            className="flex flex-wrap items-center justify-center gap-4 mb-8 text-sm md:text-base"
+          >
+            <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-card-bg/50 border border-card-border">
+              <span className="text-brand-primary font-semibold">{data.profile.stats?.projectsDelivered || "25+"}</span>
+              <span className="text-foreground/60">Projects</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-card-bg/50 border border-card-border">
+              <span className="text-brand-primary font-semibold">{data.profile.stats?.clientSatisfaction || "98%"}</span>
+              <span className="text-foreground/60">Satisfaction</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-card-bg/50 border border-card-border">
+              <span className="text-brand-primary font-semibold">{data.profile.availability?.responseTime || "< 2h"}</span>
+              <span className="text-foreground/60">Response</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-green-500/10 border border-green-500/30">
+              <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+              <span className="text-green-400 font-semibold">{data.profile.availability?.status || "Available"}</span>
+            </div>
+          </motion.div>
+          
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5 }}
+            className="text-base md:text-lg text-foreground/50 max-w-2xl mx-auto mb-12 leading-relaxed"
+          >
+            {data.profile.valueProposition}
           </motion.p>
           
           <motion.div
@@ -119,19 +150,23 @@ export const Hero = () => {
             transition={{ delay: 0.5 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
-            <Button 
-              size="lg" 
-              className="h-14 px-10 text-base group glow-effect"
-              onClick={() => scrollToSection("projects")}
-            >
-              View Projects
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
             <a href="mailto:contact@indresh.dev">
-              <Button variant="outline" size="lg" className="h-14 px-10 text-base border-card-border hover:border-brand-primary">
-                Get in Touch
+              <Button 
+                size="lg" 
+                className="h-14 px-10 text-base group glow-effect"
+              >
+                Start Your Project
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
             </a>
+            <Button 
+              variant="outline" 
+              size="lg" 
+              className="h-14 px-10 text-base border-card-border hover:border-brand-primary"
+              onClick={() => scrollToSection("projects")}
+            >
+              View Portfolio
+            </Button>
           </motion.div>
         </motion.div>
       </div>

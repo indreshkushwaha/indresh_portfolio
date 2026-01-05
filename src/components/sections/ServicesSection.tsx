@@ -18,7 +18,7 @@ export const ServicesSection = () => {
             Pricing & <span className="gradient-text">Services</span>
           </h2>
           <p className="text-foreground/60 max-w-2xl mx-auto text-lg">
-            Tailored solutions for your business needs
+            Comprehensive services designed to accelerate your business growth with measurable ROI
           </p>
         </div>
 
