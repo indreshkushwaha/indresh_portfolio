@@ -31,17 +31,17 @@ export const ProjectsSection = () => {
           className="mb-20 text-center"
         >
           <span className="inline-block px-3 py-1 rounded-full bg-card-bg border border-card-border text-brand-primary text-sm font-mono mb-4">
-            PROJECTS
+            ALL PROJECTS
           </span>
           <h2 className="text-5xl md:text-6xl font-bold mb-4">
-            Featured <span className="gradient-text">Work</span>
+            Complete <span className="gradient-text">Portfolio</span>
           </h2>
           <p className="text-foreground/60 max-w-2xl mx-auto text-lg">
-            Real-world applications built with modern technologies
+            Browse through all {data.projects.length} projects showcasing diverse industries, technologies, and business solutions
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {data.projects.map((project, index) => {
             const projectUrl = formatUrl(project.url);
             
@@ -88,9 +88,17 @@ export const ProjectsSection = () => {
                     <h3 className="text-2xl font-bold mb-3 group-hover:text-brand-primary transition-colors">
                       {project.name}
                     </h3>
-                    <p className="text-foreground/60 mb-6 leading-relaxed flex-grow">
+                    <p className="text-foreground/60 mb-4 leading-relaxed flex-grow">
                       {project.description}
                     </p>
+                    
+                    {/* Impact Metrics */}
+                    {(project as any).impact && (
+                      <div className="mb-4 p-3 rounded-lg bg-brand-primary/5 border border-brand-primary/20">
+                        <p className="text-xs font-semibold text-brand-primary mb-1">KEY IMPACT</p>
+                        <p className="text-sm text-foreground/80 leading-relaxed">{(project as any).impact}</p>
+                      </div>
+                    )}
                     
                     <div className="flex flex-wrap gap-2 mb-6">
                       {project.stack.map((tech, i) => (

@@ -86,12 +86,14 @@ export const PricingCard = ({
         </ul>
       </div>
 
-      <Button
-        variant={isPopular ? "default" : "outline"}
-        className="w-full relative z-10"
-      >
-        Get Started
-      </Button>
+      <a href="mailto:contact@indresh.dev">
+        <Button
+          variant={isPopular ? "default" : "outline"}
+          className="w-full relative z-10"
+        >
+          Get Started
+        </Button>
+      </a>
     </motion.div>
   );
 };
