@@ -4,11 +4,7 @@
     "role": "Senior Full Stack & DevOps Engineer",
     "experience": "4+ Years",
     "headline": "Building scalable digital ecosystems with precision engineering.",
-    "about": "Expert in Next.js, Cloud Architecture, and CI/CD pipelines. Transforming complex requirements into elegant, high-performance web solutions.",
-    "socials": {
-      "github": "https://github.com/indresh",
-      "linkedin": "https://linkedin.com/in/indresh"
-    }
+    "about": "Expert in Next.js, Cloud Architecture, and CI/CD pipelines. Transforming complex requirements into elegant, high-performance web solutions."
   },
   "projects": [
     {
@@ -38,6 +34,13 @@
       "stack": ["Next.js", "NestJS", "PostgreSQL"],
       "description": "Comprehensive resource library with microservices architecture.",
       "gradient": "from-emerald-400 to-teal-500"
+    },
+    {
+      "name": "Drive lah",
+      "url": "https://www.drivelah.sg/",
+      "stack": ["Next.js", "React", "TypeScript", "Node.js"],
+      "description": "Singapore's largest peer-to-peer car rental and car sharing platform with comprehensive insurance coverage.",
+      "gradient": "from-cyan-400 to-blue-500"
     }
   ],
   "services": [
@@ -71,6 +74,98 @@
       "role": "Founder, TechStart",
       "content": "The attention to detail in the UI combined with rock-solid backend logic is rare."
     }
-  ]
+  ],
+  "techStack": {
+    "vectorDatabases": [
+      { "name": "Qdrant", "icon": "🔍" },
+      { "name": "Pinecone", "icon": "🌲" },
+      { "name": "ChromaDB", "icon": "🎨" },
+      { "name": "Milvus", "icon": "⚡" }
+    ],
+    "frontend": [
+      { "name": "HTML5", "icon": "🌐" },
+      { "name": "CSS3", "icon": "🎨" },
+      { "name": "JavaScript", "icon": "📜" },
+      { "name": "TypeScript", "icon": "📘" },
+      { "name": "JavaScript ES6", "icon": "⚡" },
+      { "name": "Next.js", "icon": "▲" },
+      { "name": "Vue.js", "icon": "💚" },
+      { "name": "Nuxt.js", "icon": "💚" },
+      { "name": "Angular", "icon": "🅰️" }
+    ],
+    "styling": [
+      { "name": "Tailwind CSS", "icon": "💨" },
+      { "name": "Bootstrap", "icon": "🎯" },
+      { "name": "Three.js", "icon": "🎮" }
+    ],
+    "backend": [
+      { "name": "Node.js", "icon": "🟢" },
+      { "name": "Express.js", "icon": "⚡" },
+      { "name": "HTTP", "icon": "🌐" },
+      { "name": "Cluster", "icon": "🔗" },
+      { "name": "Multithreading", "icon": "🧵" },
+      { "name": "ORM", "icon": "🗄️" },
+      { "name": "SQLite", "icon": "💾" },
+      { "name": "Graph Databases", "icon": "📊" },
+      { "name": "MongoDB", "icon": "🍃" },
+      { "name": "CouchDB", "icon": "🛋️" },
+      { "name": "MySQL", "icon": "🗄️" },
+      { "name": "PostgreSQL", "icon": "🐘" },
+      { "name": "Redis", "icon": "🔴" },
+      { "name": "Memcache", "icon": "⚡" },
+      { "name": "Kafka", "icon": "📨" },
+      { "name": "RabbitMQ", "icon": "🐰" },
+      { "name": "Distributed Systems", "icon": "🌐" }
+    ],
+    "python": [
+      { "name": "Python", "icon": "🐍" },
+      { "name": "Django", "icon": "🎸" },
+      { "name": "FastAPI", "icon": "⚡" },
+      { "name": "Flask", "icon": "🌶️" },
+      { "name": "RAG", "icon": "🧠" },
+      { "name": "Graph-RAG", "icon": "🕸️" }
+    ],
+    "monitoring": [
+      { "name": "Analytics", "icon": "📊" },
+      { "name": "Datadog", "icon": "🐕" },
+      { "name": "Grafana", "icon": "📈" },
+      { "name": "Prometheus", "icon": "🔥" },
+      { "name": "Kibana", "icon": "🔍" },
+      { "name": "Elasticsearch", "icon": "🔎" },
+      { "name": "Vector Databases", "icon": "🗂️" }
+    ],
+    "cloud": [
+      { "name": "AWS", "icon": "☁️" },
+      { "name": "CI/CD", "icon": "🔄" },
+      { "name": "Kubernetes", "icon": "⚓" },
+      { "name": "Docker", "icon": "🐳" },
+      { "name": "S3", "icon": "🪣" },
+      { "name": "CloudWatch", "icon": "👁️" },
+      { "name": "EKS", "icon": "☸️" },
+      { "name": "ECS", "icon": "📦" },
+      { "name": "Auto Scaling", "icon": "📈" },
+      { "name": "Multi Availability", "icon": "🌍" },
+      { "name": "Fault Tolerance", "icon": "🛡️" },
+      { "name": "Scalable Systems", "icon": "⚡" }
+    ],
+    "devops": [
+      { "name": "Terraform", "icon": "🏗️" },
+      { "name": "Linux", "icon": "🐧" },
+      { "name": "Debian", "icon": "🔴" },
+      { "name": "VPS", "icon": "🖥️" },
+      { "name": "GitHub Actions", "icon": "⚙️" },
+      { "name": "Jenkins", "icon": "🤖" },
+      { "name": "Solution Architect", "icon": "🏛️" },
+      { "name": "Ansible", "icon": "🔧" },
+      { "name": "GitHub", "icon": "🐙" },
+      { "name": "Jira", "icon": "🎯" }
+    ],
+    "tools": [
+      { "name": "SonarQube", "icon": "🔍" },
+      { "name": "SonarLint", "icon": "🔎" },
+      { "name": "Nginx", "icon": "🌐" },
+      { "name": "Serverless Architect", "icon": "⚡" },
+      { "name": "Lambda Function", "icon": "λ" }
+    ]
+  }
 }
-
